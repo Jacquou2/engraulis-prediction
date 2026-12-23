@@ -1,0 +1,11 @@
+# Written in 2022 on Kaggle/Colab (Python 3.7). These versions keep the 2022 code working
+# (e.g. seaborn's positional arguments and distplot, pandas' short option names).
+numpy<2
+pandas>=1.3,<2
+scikit-learn>=1.0,<1.3
+scipy<1.12
+matplotlib<3.8
+seaborn>=0.11,<0.12
+plotly<6
+lightgbm<4
+jupyter
